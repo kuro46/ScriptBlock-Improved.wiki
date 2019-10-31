@@ -1,1 +1,1 @@
-ScriptBlock-Improvedのウィキにようこそ！初めて使う場合は[スタートガイド](スタートガイド)を見ておくことをおすすめします。
+ScriptBlock-Improvedのウィキにようこそ！
